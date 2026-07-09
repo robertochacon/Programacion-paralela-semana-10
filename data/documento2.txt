@@ -1,0 +1,10 @@
+El modelo MapReduce fue popularizado por Google para procesar datos.
+Hadoop implementa el modelo MapReduce de forma abierta y gratuita.
+El mapper lee lineas de texto y emite pares clave valor.
+El reducer agrupa los valores por clave y calcula un total.
+Entre el mapper y el reducer ocurre la fase de shuffle y sort.
+La fase de shuffle mueve los datos por la red hacia los reducers.
+El combiner reduce el trafico de red al pre agregar datos localmente.
+El particionador decide a que reducer va cada clave del conjunto de datos.
+Un buen particionador equilibra la carga entre todos los reducers.
+El balance de carga mejora el rendimiento del procesamiento de datos.

@@ -1,0 +1,10 @@
+El conteo de palabras es el ejemplo clasico de MapReduce en Big Data.
+El programa WordCount cuenta cuantas veces aparece cada palabra.
+Cada palabra se convierte en una clave dentro del proceso MapReduce.
+El valor asociado a cada palabra comienza siempre en el numero uno.
+El reducer suma todos los unos para obtener el total de cada palabra.
+Este ejemplo simple demuestra el poder del procesamiento distribuido.
+Muchas empresas de tecnologia usan Hadoop para analizar sus datos.
+El analisis de datos ayuda a descubrir patrones ocultos en la informacion.
+Los patrones permiten predecir tendencias futuras del mercado.
+El futuro del Big Data depende de herramientas como Hadoop y Spark.

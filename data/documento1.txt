@@ -1,0 +1,10 @@
+El Big Data se refiere al procesamiento de grandes volumenes de datos.
+Los datos crecen cada dia a una velocidad enorme en el mundo digital.
+Hadoop es un framework que permite procesar datos de forma distribuida.
+El modelo MapReduce divide el trabajo en tareas de mapa y reduccion.
+Cada tarea de mapa procesa una parte de los datos de entrada.
+La fase de reduccion agrega los resultados de todas las tareas de mapa.
+El almacenamiento distribuido se realiza mediante el sistema de archivos HDFS.
+Un cluster de Hadoop puede tener muchos nodos trabajando en paralelo.
+El paralelismo permite procesar datos mucho mas rapido que un solo equipo.
+Las empresas usan Big Data para tomar mejores decisiones de negocio.

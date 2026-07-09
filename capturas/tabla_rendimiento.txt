@@ -1,0 +1,10 @@
+Reducers | Combiner |  Tiempo medio (ms) | Palabras
+-------------------------------------------------------
+       1 |       NO |             0.1915 |      168
+       2 |       NO |             0.1571 |      168
+       4 |       NO |             0.1626 |      168
+       1 |       SI |             0.1446 |      168
+       2 |       SI |             0.1384 |      168
+       4 |       SI |             0.1524 |      168
+
+Grafico guardado en capturas/grafico_rendimiento.png

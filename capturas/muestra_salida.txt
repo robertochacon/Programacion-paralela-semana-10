@@ -1,0 +1,22 @@
+a	4
+abierta	1
+agrega	1
+agregar	1
+agrupa	1
+al	2
+almacenamiento	1
+analisis	1
+analizar	1
+aparece	1
+archivos	1
+asociado	1
+ayuda	1
+balance	1
+big	4
+buen	1
+cada	7
+calcula	1
+carga	2
+clasico	1
+...
+Total palabras distintas: 168
